@@ -9,7 +9,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 
-// Java автоматически генерирует equals() и hashCode() для record на основе всех его компонентов
+// Java автоматически создаёт equals() и hashCode() для record на основе всех его компонентов
 
 public class TestLogParser {
     public record ParseResult(List<TestResult> results, List<String> errors) {
