@@ -10,7 +10,6 @@
     </properties>
 
     <dependencies>
-        <!-- JUnit не попадёт в итоговый JAR. Scope test подключает его только для компиляции и запуска тестов. -->
         <dependency>
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter</artifactId>
